@@ -23,8 +23,8 @@ plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-t
 title:		           "Trabajo de IAW/paginas estaticas"
 description:	       "En este trabajo desmostraremos nuestro conocimientos en el despligue y personalizacion de paginas estaticas,
   tocando varios aspectos y desplegandolo en vario sitios"
-baseurl: "/actividad21-1A"
-url: "https://JorgeMorenoGutierrez.github.io"
+baseurl: "/actividad21-2A"
+url: "https://jorgemorenogutierrez.github.io"
 destination: docs
 include: [".nojekyll"]
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
